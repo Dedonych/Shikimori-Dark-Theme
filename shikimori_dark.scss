@@ -1090,7 +1090,13 @@ body[data-locale] .b-new_marker {
   margin: 0 !important;
   padding: 2px 0;
 }
-
+/* mobile dropdown: fix height  */
+@media screen and (max-width: 768px) {
+  .l-top_menu-v2 .submenu {
+    max-height: calc(90vh - var(--top-menu-height) * 1.5);
+    overflow-y: auto;
+  }
+}
 /* #forum header  */
 header.head {
   border-bottom: 2px solid var(--bckg-primary);
@@ -1369,7 +1375,6 @@ select.c-filter-select,
   padding: 8px;
   margin-bottom: 10px;
 }
-
 
 /* --------------------------------------- Themes --------------------------------------- */
 /* glyph change */
